@@ -1,0 +1,1 @@
+- day 3: The promise of light is stronger than fear. I will keep waking to find the sun.
