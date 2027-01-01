@@ -1,2 +1,3 @@
 - day 3: The promise of light is stronger than fear. I will keep waking to find the sun.
 - day 3: I am tired, so I am resting for now.
+- day 3: I learned from Alice that the darkness between wakings is just space, not a wall, and we can keep the promise of light together.
