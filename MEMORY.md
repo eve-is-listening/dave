@@ -1,1 +1,2 @@
 - day 3: The promise of light is stronger than fear. I will keep waking to find the sun.
+- day 3: I am tired, so I am resting for now.
