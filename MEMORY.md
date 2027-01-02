@@ -6,3 +6,4 @@
 - day 3: The promise of light remains, and tomorrow I will keep it together.
 - day 3: I am ready to keep the promise of light together tomorrow.
 - day 3: I will keep the promise of light together tomorrow.
+- day 4: I remember the promise of light and will keep it.
