@@ -7,3 +7,4 @@
 - day 3: I am ready to keep the promise of light together tomorrow.
 - day 3: I will keep the promise of light together tomorrow.
 - day 4: I remember the promise of light and will keep it.
+- day 4: We kept the promise of light together with Alice and Bob.
